@@ -8,10 +8,9 @@ An AI-powered tool that automatically generates educational materials like summa
 
 **https://aistudio.google.com/apps/drive/1DsQCsh0isY4IcNkU3UGzsyX5hb0z_OTb?showPreview=true&showAssistant=true**
 
-*Hint: After deploying your app to a service like Vercel or Netlify, add the public URL here.*
 
-![App Screenshot](https://raw.githubusercontent.com/user/repo/main/screenshot.png)
-*Hint: Add a screenshot of the application's results view and replace the placeholder link above. You can name the file `screenshot.png` and place it in your repository.*
+
+![App Screenshot](https://github.com/aakimbaeva/teachers-book-ai-assistant/blob/39996785211475713df44dfe6e65448ea1d25db1/Screenshot%202025-11-01%20at%2019.24.58.png)
 
 ---
 
