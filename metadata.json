@@ -1,0 +1,5 @@
+{
+  "name": "Teacher's Book Assistant",
+  "description": "An AI-powered tool that automatically generates educational materials like summaries, quizzes, and discussion questions from any Russian-language book text. This app helps teachers save time and create engaging lessons.",
+  "requestFramePermissions": []
+}
