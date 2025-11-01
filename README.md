@@ -6,7 +6,7 @@ An AI-powered tool that automatically generates educational materials like summa
 
 ### 🎥 Live Demo & Screenshots
 
-**[➡️ Add Your Live Demo Link Here]**
+**https://aistudio.google.com/apps/drive/1DsQCsh0isY4IcNkU3UGzsyX5hb0z_OTb?showPreview=true&showAssistant=true**
 
 *Hint: After deploying your app to a service like Vercel or Netlify, add the public URL here.*
 
